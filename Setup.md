@@ -5,6 +5,8 @@
 
 **MongoDB**
 
+Instructions for installing MongoDB for WSL can be found [here](https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-database#install-mongodb)
+
 ## Install
 1. Clone this repo: `git clone git@github.com:kylehoover/archivist.git`
 2. In the root folder
