@@ -7,7 +7,8 @@
 1. Install MongoDB
    - Instructions for installing MongoDB for WSL can be found [here](https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-database#install-mongodb)
 2. Start your local MongoDB instance: `mongod --fork`
-3. Alternatively, you could use [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) if you don't want to setup a local instance
+
+Alternatively, you could use [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) if you don't want to setup a local instance
 
 ## Install
 1. Clone this repo: `git clone git@github.com:kylehoover/archivist.git`
